@@ -1,0 +1,110 @@
+[
+  {
+    "id": "EVAL-01",
+    "expected": "web",
+    "found": "web",
+    "fix": "restart",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 14.9
+  },
+  {
+    "id": "EVAL-02",
+    "expected": "web",
+    "found": "web",
+    "fix": "restart",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 12.2
+  },
+  {
+    "id": "EVAL-03",
+    "expected": "app",
+    "found": "app",
+    "fix": "restart",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 12.6
+  },
+  {
+    "id": "EVAL-04",
+    "expected": "app",
+    "found": "app",
+    "fix": "restart",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 10.8
+  },
+  {
+    "id": "EVAL-05",
+    "expected": "db",
+    "found": "db",
+    "fix": "restart",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 10.5
+  },
+  {
+    "id": "EVAL-06",
+    "expected": "db",
+    "found": "db",
+    "fix": "restart",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 10.3
+  },
+  {
+    "id": "EVAL-07",
+    "expected": "redis",
+    "found": "redis",
+    "fix": "restart",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 36.0
+  },
+  {
+    "id": "EVAL-08",
+    "expected": "redis",
+    "found": "redis",
+    "fix": "restart",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 37.0
+  },
+  {
+    "id": "EVAL-09",
+    "expected": "redis",
+    "found": "redis",
+    "fix": "restore_config",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 36.2
+  },
+  {
+    "id": "EVAL-10",
+    "expected": "redis",
+    "found": "redis",
+    "fix": "restore_config",
+    "correct": true,
+    "status": "RESOLVED \u2705",
+    "seconds": 33.9
+  },
+  {
+    "id": "EVAL-11",
+    "expected": "none",
+    "found": "none",
+    "fix": "none",
+    "correct": true,
+    "status": "-",
+    "seconds": 13.8
+  },
+  {
+    "id": "EVAL-12",
+    "expected": "none",
+    "found": "none",
+    "fix": "none",
+    "correct": true,
+    "status": "-",
+    "seconds": 8.1
+  }
+]

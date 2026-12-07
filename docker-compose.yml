@@ -1,0 +1,35 @@
+services:
+  web:
+    image: nginx
+    container_name: web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - app
+
+  app:
+    build: ./app
+    container_name: app
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://resolveops:resolveops@db:5432/company
+      REDIS_HOST: redis
+      REDIS_PORT: "${REDIS_PORT:-6379}"
+    depends_on:
+      - db
+      - redis
+
+  db:
+    image: postgres:16
+    container_name: db
+    environment:
+      POSTGRES_USER: resolveops
+      POSTGRES_PASSWORD: resolveops
+      POSTGRES_DB: company
+
+  redis:
+    image: redis:7
+    container_name: redis

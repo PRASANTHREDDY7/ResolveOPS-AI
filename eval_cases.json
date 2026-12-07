@@ -1,0 +1,14 @@
+[
+    {"id": "EVAL-01", "incident": "web_down",     "complaint": "Nobody can open the company website.",               "expected": "web",   "expected_fix": "restart"},
+    {"id": "EVAL-02", "incident": "web_down",     "complaint": "The site will not load at all, connection refused.", "expected": "web",   "expected_fix": "restart"},
+    {"id": "EVAL-03", "incident": "app_down",     "complaint": "The website shows a 502 Bad Gateway error.",         "expected": "app",   "expected_fix": "restart"},
+    {"id": "EVAL-04", "incident": "app_down",     "complaint": "The website gives an error page since this morning.", "expected": "app",   "expected_fix": "restart"},
+    {"id": "EVAL-05", "incident": "db_down",      "complaint": "Users get an error when they open the website.",     "expected": "db",    "expected_fix": "restart"},
+    {"id": "EVAL-06", "incident": "db_down",      "complaint": "The site shows Internal Server Error for everyone.", "expected": "db",    "expected_fix": "restart"},
+    {"id": "EVAL-07", "incident": "cache_down",   "complaint": "The company website is very slow today.",            "expected": "redis", "expected_fix": "restart"},
+    {"id": "EVAL-08", "incident": "cache_down",   "complaint": "Pages take forever to load.",                        "expected": "redis", "expected_fix": "restart"},
+    {"id": "EVAL-09", "incident": "config_error", "complaint": "The website became very slow after a deployment.",   "expected": "redis", "expected_fix": "restore_config"},
+    {"id": "EVAL-10", "incident": "config_error", "complaint": "Pages load slowly but nothing seems down.",           "expected": "redis", "expected_fix": "restore_config"},
+    {"id": "EVAL-11", "incident": "none",         "complaint": "The website is slow.",                               "expected": "none",  "expected_fix": "none"},
+    {"id": "EVAL-12", "incident": "none",         "complaint": "Can you check if the website is OK?",                "expected": "none",  "expected_fix": "none"}
+  ]
